@@ -22,11 +22,10 @@ const injectSvg = () => {
         const svg = mapContainer.value.querySelector('svg');
         if (svg) {
             // Ensure width/height responsive if not already
-            svg.classList.add('w-full', 'h-auto', 'mx-auto');
+            svg.classList.remove('w-full'); // Remove potentially existing w-full from raw svg or previous logic
+            svg.classList.add('w-[95%]', 'lg:w-[95%]', 'h-auto', 'mx-auto');
             if (props.isMini) {
                 svg.classList.add('max-h-[300px]');
-            } else {
-                svg.classList.add('max-h-[65vh]');
             }
         }
         
@@ -126,7 +125,7 @@ onMounted(() => {
 </script>
 
 <template>
-  <div class="w-full flex justify-center overflow-x-auto bg-white rounded-box p-4 border relative" 
+  <div class="w-full flex justify-center overflow-x-auto bg-base-100 rounded-box relative" 
        :class="isMini ? '' : 'min-h-[300px]'"
        @click="handleMapClick">
     

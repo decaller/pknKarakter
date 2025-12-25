@@ -2,7 +2,7 @@
 <svg clip-rule="evenodd" fill-rule="evenodd" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="1.5" version="1.1" viewBox="0 0 2481 2406" xmlns="http://www.w3.org/2000/svg" xmlns:serif="http://www.serif.com/">
 
 	<!-- Backgrounds -->
-	<rect width="2480.3" height="2405.2" fill="#fff"/>
+	<rect width="2480.3" height="2405.2" class="map-bg" rx="100" ry="100"/>
 
 	<!-- Pillars -->
 	<!-- 2 (Introvert - Extrovert) -->
@@ -109,6 +109,7 @@
     </g>
 
 	<!-- Icons -->
+	<g class="map-fill-content">
 	<path d="m1515.2 1851.6h64.948c-4.427-10.531-13.732-18.708-25.145-21.129.509-1.062.818-2.237.818-3.491 0-4.492-3.655-8.147-8.147-8.147s-8.146 3.655-8.146 8.147c0 1.254.308 2.429.817 3.491-11.413 2.421-20.718 10.598-25.145 21.129zm32.474-27.336c1.498 0 2.716 1.217 2.716 2.716 0 1.498-1.218 2.715-2.716 2.715s-2.715-1.217-2.715-2.715c0-1.499 1.217-2.716 2.715-2.716z" fill-rule="nonzero"/>
 	<path d="m1591.4 1857h-87.077v2.716c0 4.499 3.647 8.146 8.147 8.146h70.784c4.499 0 8.146-3.647 8.146-8.146z" fill-rule="nonzero"/>
 	<path d="m1521.9 1905.5c1.543-1.358 3.588-2.079 5.585-2.031l27.189.652 26.423-24.901-1.993-1.993c-2.756-2.748-7.135-2.941-10.131-.456l-15.426 12.799h-22.103v-5.431h19.009v-2.715c0-4.499-3.648-8.147-8.147-8.147h-15.033c-3.625 0-7.036 1.414-9.624 4.002l-18.972 19.266 16.782 14.93z" fill-rule="nonzero"/>
@@ -141,6 +142,7 @@
 	<path d="m1234.7 1884.2c-4.091-4.572-6.344-10.47-6.344-16.609 0-13.736 11.175-24.911 24.911-24.911 5.761 0 11.234 1.991 15.585 5.48 4.351-3.489 9.824-5.48 15.586-5.48.427 0 .853.011 1.275.032-.338-16.385-13.77-29.611-30.234-29.611-9.208 0-17.808 4.19-23.495 11.205-5.686-7.015-14.287-11.205-23.495-11.205-16.676 0-30.242 13.567-30.242 30.242 0 7.453 2.735 14.614 7.701 20.162 4.956 5.537 46.036 44.442 46.036 44.442s7.251-6.625 13.713-12.824c-5.125-4.97-9.661-9.431-10.997-10.923z" clip-path="url(#clipPath2561)" fill-rule="nonzero"/>
 	<path d="m1268.8 1907.3c.001 0 25.512-24.341 28.744-27.953 2.796-3.123 4.496-7.248 4.496-11.769 0-9.751-7.904-17.655-17.655-17.655-6.671 0-12.475 3.703-15.477 9.163h-.215c-3.002-5.46-8.807-9.163-15.478-9.163-9.751 0-17.655 7.904-17.655 17.655 0 4.521 1.7 8.646 4.496 11.769 3.232 3.612 28.743 27.952 28.744 27.953z" clip-path="url(#clipPath2553)" fill-rule="nonzero"/>
 
+	</g>
 	<!-- Arrows -->
 	<defs>
 		<marker id="b" overflow="visible" markerHeight="1" markerWidth="1" orient="auto-start-reverse" preserveAspectRatio="xMidYMid" viewBox="0 0 1 1">
@@ -200,14 +202,14 @@
     <!-- Texts -->
     <!-- Arab -->
     <!-- 3 -->
-    <g font-family="'Arabic Typesetting'" font-size="53.333px" text-anchor="middle" direction="rtl" fill="#000000">
+    <g font-family="'Arabic Typesetting'" font-size="53.333px" text-anchor="middle" direction="rtl" class="map-fill-content">
         <text id="3.1-arab" x="1238.7888" y="397.33014">الهَوَى</text>
         <text id="3.2-arab" x="1238.88" y="1182.9497">العَقْل</text>
         <text id="3.3-arab" x="1238.9451" y="1964.6289">الخِدْمَة</text>
     </g>
 
     <!-- 6 -->
-    <g font-family="'Arabic Typesetting'" font-size="53.333px" text-anchor="middle" direction="rtl" fill="#000000">
+    <g font-family="'Arabic Typesetting'" font-size="53.333px" text-anchor="middle" direction="rtl" class="map-fill-content">
         <text id="6.1-arab" x="1545.0291" y="402.6947">التَّأْثِيْر</text>
         <text id="6.2-arab" x="931.29236" y="402.81189">الحَمَاسَة</text>
         <text id="6.3-arab" x="1543.74" y="1181.5825">التَّعَامُل</text>
@@ -218,7 +220,7 @@
 
     <!-- 40 -->
     <!-- Introvert -->
-    <g font-family="'Arabic Typesetting'" font-size="42.667px" fill="#000000" text-anchor="end">
+    <g font-family="'Arabic Typesetting'" font-size="42.667px" class="map-fill-content" text-anchor="end">
         <text id="40.1-arab" x="388.89423" y="85.923737">الهِمَّة</text>
         <text id="40.2-arab" x="391.78323" y="173.51611">الاِحْسَان</text>
         <text id="40.3-arab" x="389.11722" y="260.35651">العِزَّة</text>
@@ -239,7 +241,7 @@
     </g>
 
     <!-- Extrovert -->
-    <g font-family="'Arabic Typesetting'" font-size="42.667px" fill="#000000" text-anchor="start">
+    <g font-family="'Arabic Typesetting'" font-size="42.667px" class="map-fill-content" text-anchor="start">
         <text id="40.18-arab" x="2073.3447" y="91.084877">الشَّجَاعَة</text>
         <text id="40.19-arab" x="2075.9995" y="176.36707">الغَيْرَة</text>
         <text id="40.20-arab" x="2073.7778" y="270.14862">المُنَافَسَة</text>
@@ -267,20 +269,20 @@
 
 	<!-- Latin -->
 	<!-- In & Ex -->
-    <g font-family="'Arabic Typesetting'" font-size="53.333px" text-align="center" text-anchor="middle" fill="#000000" stroke="#000000">
+    <g font-family="'Arabic Typesetting'" font-size="53.333px" text-align="center" text-anchor="middle" class="map-fill-content map-stroke-content">
         <text id="2.1-indo" x="594.07471" y="2297.156"><tspan x="594.07471" y="2297.156">Introvert</tspan></text>
 	    <text id="2.2-indo" x="1885.2305" y="2297.156"><tspan x="1885.2305" y="2297.156">Extrovert</tspan></text>
     </g>
 
 	<!-- 3 -->
-    <g font-family="'Arabic Typesetting'" font-size="42.667px" text-align="center" text-anchor="middle" fill="#000000">
+    <g font-family="'Arabic Typesetting'" font-size="42.667px" text-align="center" text-anchor="middle" class="map-fill-content">
         <text id="3.1-indo" x="1238.7888" y="455.33014">KARSA</text>
         <text id="3.2-indo" x="1238.88" y="1240.9497">CIPTA</text>
         <text id="3.3-indo" x="1238.9451" y="2022.6289">RASA</text>
     </g>
 
 	<!-- 6 -->
-    <g font-family="'Arabic Typesetting'" font-size="42.667px" text-align="center" text-anchor="middle" fill="#000000">
+    <g font-family="'Arabic Typesetting'" font-size="42.667px" text-align="center" text-anchor="middle" class="map-fill-content">
         <text id="6.1-indo" x="931.29236" y="460.81189">BEKERJA KERAS</text>
         <text id="6.2-indo" x="941.99542" y="1240.8716">BERPIKIR</text>
         <text id="6.3-indo" x="935.87567" y="2022.668">BERPERASAAN</text>
@@ -291,7 +293,7 @@
 
 	<!-- 40 -->
     <!-- Introvert -->
-    <g text-align="end" text-anchor="end" font-family="'Arabic Typesetting'" font-size="42.667px" fill="#000000">
+    <g text-align="end" text-anchor="end" font-family="'Arabic Typesetting'" font-size="42.667px" class="map-fill-content">
         <text x="390.69275" y="384.19949">berwibawa</text>
         <text x="391.78323" y="209.51607">perfeksionis</text>
         <text x="389.71292" y="471.17661">bertekad kuat</text>
@@ -312,7 +314,7 @@
 	</g>
 
     <!-- Extrovert -->
-    <g font-family="'Arabic Typesetting'" font-size="42.667px" fill="#000000">
+    <g font-family="'Arabic Typesetting'" font-size="42.667px" class="map-fill-content">
         <text x="2073.7778" y="306.14859">kompetitif</text>
         <text x="2073.3447" y="127.08484">pemberani</text>
         <text x="2075.6023" y="644.54297">dermawan</text>

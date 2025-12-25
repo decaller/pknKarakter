@@ -36,6 +36,8 @@
   cursor: pointer;
   transition: all 0.2s ease;
   vector-effect: non-scaling-stroke;
+  stroke: var(--color-base-content) !important;
+  stroke-width: 1px;
 }
 
 .map-shape:hover {
@@ -45,9 +47,21 @@
 }
 
 .map-text {
-  fill: #000000 !important;
+  fill: var(--color-base-content) !important;
   font-weight: bold;
   pointer-events: none;
+}
+
+.map-bg {
+  fill: var(--color-base-100);
+}
+
+.map-fill-content {
+  fill: var(--color-base-content) !important;
+}
+
+.map-stroke-content {
+  stroke: var(--color-base-content) !important;
 }
 
 /* Highlight Animation */
