@@ -6,7 +6,8 @@ import tb40Svg from '../assets/tb40.svg?raw';
 
 const props = defineProps({
   isMini: Boolean,
-  highlightItem: Object
+  highlightItem: Object,
+  filteredItems: Array
 });
 
 const emit = defineEmits(['select']);
@@ -36,27 +37,51 @@ const injectSvg = () => {
 const colorMap = () => {
     if (!mapContainer.value || !allItems.value.length) return;
 
+    // Create a Set of filtered IDs for O(1) lookup if filteredItems is provided
+    let filteredIds = null;
+    if (props.filteredItems && props.filteredItems.length > 0) {
+        filteredIds = new Set(props.filteredItems.map(i => `${i.groupId}-${i.pillar.no}`));
+    }
+    // If filteredItems is provided but empty, it means no matches from search/filter, so everything should be gray.
+    // However, if filteredItems is undefined/null (not passed), we treat it as "show all".
+    const hasFilter = props.filteredItems !== undefined && props.filteredItems !== null;
+
     allItems.value.forEach((item) => {
         // ID format in tb40.svg is "Group.No" example: "2.1", "40.10"
-        // We use querySelector with attribute selector to handle numeric IDs
         const id = `${item.groupId}.${item.pillar.no}`;
-        // Escape logic or just attribute selector
         const el = mapContainer.value.querySelector(`[id="${id}"]`);
         
         if (el) {
-            // Add interaction class
             el.classList.add('map-shape');
-            // Remove previous template fills if any (they have some {{}} garbage or defaults)
             
-            const colorCode = getLineageColor(item);
+            // Determine Color
+            let colorCode = 'gray'; // Default to gray (filtered out)
+            
+            // Check if item should be colored
+            // If no filter is active (hasFilter is false), show everything.
+            // If filter IS active, check if item is in the filtered set.
+            const itemUid = `${item.groupId}-${item.pillar.no}`;
+            const isMatch = !hasFilter || (filteredIds && filteredIds.has(itemUid));
+
+            if (isMatch) {
+                colorCode = getLineageColor(item);
+            }
+
             const styles = getCardStyles(colorCode);
 
+            // Apply Fill
             if (item.groupId === "2") {
-                el.setAttribute("fill", item.pillar.no === "1" ? "#9333ea" : "#06b6d4");
-                el.setAttribute("fill-opacity", "0.2");
+                // Group 2 Special Handling
+                if (isMatch) {
+                     el.setAttribute("fill", item.pillar.no === "1" ? "#9333ea" : "#06b6d4");
+                     el.setAttribute("fill-opacity", "0.2");
+                } else {
+                     // Filtered out Group 2 -> Gray with low opacity
+                     el.setAttribute("fill", "#e5e7eb"); // Gray-200 equivalent
+                     el.setAttribute("fill-opacity", "0.2");
+                }
             } else {
                 el.setAttribute("fill", styles.hex);
-                // Reset opacity if template had it
                 el.setAttribute("fill-opacity", "1");
             }
             
@@ -112,6 +137,10 @@ const handleMapClick = (e) => {
 };
 
 watch(allItems, () => {
+    nextTick(colorMap);
+}, { deep: true });
+
+watch(() => props.filteredItems, () => {
     nextTick(colorMap);
 }, { deep: true });
 

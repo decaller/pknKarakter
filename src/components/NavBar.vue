@@ -39,19 +39,19 @@ onMounted(() => {
           </a>
       </div>
       <div class="navbar-center">
-          <div role="tablist" class="tabs tabs-boxed bg-base-200">
+          <div role="tablist" class="tabs tabs-boxed bg-base-200 rounded-box">
               <a
                   role="tab"
-                  class="tab transition-all"
-                  :class="{ 'tab-active': activeTab === 'map' }"
+                  class="tab transition-all rounded-box"
+                  :class="{ 'tab-active !bg-primary !text-primary-content': activeTab === 'map' }"
                   @click="switchTab('map')"
               >
                   <i class="fa-solid fa-map mr-2"></i> Peta
               </a>
               <a
                   role="tab"
-                  class="tab transition-all"
-                  :class="{ 'tab-active': activeTab === 'cards' }"
+                  class="tab transition-all rounded-box"
+                  :class="{ 'tab-active !bg-primary !text-primary-content': activeTab === 'cards' }"
                   @click="switchTab('cards')"
               >
                   <i class="fa-solid fa-magnifying-glass mr-2"></i>
@@ -59,8 +59,8 @@ onMounted(() => {
               </a>
               <a
                   role="tab"
-                  class="tab transition-all"
-                  :class="{ 'tab-active': activeTab === 'table' }"
+                  class="tab transition-all rounded-box"
+                  :class="{ 'tab-active !bg-primary !text-primary-content': activeTab === 'table' }"
                   @click="switchTab('table')"
               >
                   <i class="fa-solid fa-table mr-2"></i> Tabel

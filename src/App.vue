@@ -107,7 +107,7 @@ onMounted(() => {
                               <span class="text-xs opacity-50">Klik area berwarna untuk detail</span>
                           </div>
                           <div class="card-body p-4">
-                               <MapView @select="handleSelect" />
+                               <MapView :filtered-items="filteredItems" @select="handleSelect" />
                           </div>
                     </div>
                 </div>
