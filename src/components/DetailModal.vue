@@ -143,7 +143,9 @@ const openChild = (c) => {
                   <div class="lg:col-span-1">
                       <!-- Map Preview -->
                        <div class="mb-6 w-full overflow-hidden bg-white rounded-lg p-2 flex justify-center border border-base-200 shadow-inner">
-                            <MapView :is-mini="true" :highlight-item="item" />
+                       <div class="mb-6 w-full overflow-hidden bg-white rounded-lg p-2 flex justify-center border border-base-200 shadow-inner">
+                            <MapView :is-mini="true" :highlight-item="item" @select="openChild" />
+                       </div>
                        </div>
                        <div class="text-center text-xs opacity-50 mt-2">Lokasi pada Peta</div>
                   </div>

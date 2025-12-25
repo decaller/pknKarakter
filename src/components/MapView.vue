@@ -94,7 +94,8 @@ const handleHighlight = () => {
 }
 
 const handleMapClick = (e) => {
-    if (props.isMini) return;
+    // We allow selection even in mini mode now
+    // if (props.isMini) return;
 
     const target = e.target.closest('.map-shape');
     if (target) {
